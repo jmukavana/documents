@@ -1,0 +1,36 @@
+# Ignore parent directory files and system files
+../*
+!../Documents/
+!.gitignore
+
+# Windows system files
+*.tmp
+*.log
+Thumbs.db
+Desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+
+# Node modules
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Java compiled files
+*.class
+target/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
